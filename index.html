@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UnitTemp Converter</title>
+  <!-- External CSS File  -->
+  <link rel="stylesheet" href="./Style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>🌡️UnitTemperature Converter</h2>
+         
+        <label for="Degrees"> Degrees</label>
+        <input type="text" id="Degrees" placeholder="Enter temperature">
+         <div id="error" class="error"></div>
+
+         <label for="Type">Type</label>
+          <select name="Type" id="unit">
+            <option value="Fahrenheit">Fahrenheit</option>
+            <option value="Celsius">Celsius</option>
+            <option value="Kelvin">Kelvin</option>
+          </select>
+
+        <label>Result</label>
+        <div id="Result" class="Result">--</div>
+
+         <button onclick="TemperatureConverter()">Convert</button>
+    </div>
+      <!-- External Script folder -->
+       <script src="Script.js"></script>
+</body>
+</html>
